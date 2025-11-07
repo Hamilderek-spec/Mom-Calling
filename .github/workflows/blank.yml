@@ -1,0 +1,23 @@
+/ (root)
+  package.json
+  server.js          (Express app)
+  twilio.js          (Twilio helpers / signature check)
+  elevenlabs.js      (helpers for TTS / realtime)
+  .env.example
+  README.md
+{
+  "name": "twilio-elevenlabs-voice",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4",
+    "twilio": "^5",
+    "axios": "^1",
+    "body-parser": "^1",
+    "ws": "^8",
+    "dotenv": "^16"
+  }
+}
